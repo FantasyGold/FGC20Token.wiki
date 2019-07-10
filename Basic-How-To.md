@@ -43,7 +43,7 @@ Click `Request payment` to get your receive address.
 
 ### Compile the code
 
-Open [https://ethereum.github.io/browser-solidity/](https://ethereum.github.io/browser-solidity/) in your browser. Direct links to both solidity and the example code are also located in the Smart Contacts -> Create section of the wallet. 
+Open [https://remix.ethereum.org/](https://remix.ethereum.org/) in your browser. Direct links to both solidity and the example code are also located in the Smart Contacts -> Create section of the wallet. 
 
 Click the “+” button on the top-right side，create new files `SafeMath.sol` and `FGC20Token.sol`, copy & paste your smart contract code in those two files.
 
